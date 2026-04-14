@@ -210,9 +210,12 @@ See the `LICENSE` file for more details.
 If you find this work useful for your research, please consider citing:
 
 ```bibtex
-@inproceedings{huang2026diffusionprobe,
-  title={Diffusion Probe: Generated Image Result Prediction Using CNN Probes},
-  author={Huang, Bukun and Cui, Benlei and Ye, Zhizeng and Dong, Xuemei and Hong, Haiwen and Chen, Tuo and Xue, Hui and Yang, Dingkang and Huang, Longtao and Tang, Jingqun},
-  booktitle={arXiv preprint arXiv:2602.23783},
-  year={2026}
+@misc{cui2026diffusionprobegeneratedimage,
+      title={Diffusion Probe: Generated Image Result Prediction Using CNN Probes}, 
+      author={Benlei Cui and Bukun Huang and Zhizeng Ye and Xuemei Dong and Tuo Chen and Hui Xue and Dingkang Yang and Longtao Huang and Jingqun Tang and Haiwen Hong},
+      year={2026},
+      eprint={2602.23783},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2602.23783}, 
 }
