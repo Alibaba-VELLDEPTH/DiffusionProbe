@@ -141,7 +141,7 @@ def main():
 
     # 根据训练数据反归一化
     mean = 5.8445
-    std = 0.4164
+    std = 0.5164
     raw_score = score_val * std + mean
     
     print(f"原始分数: {raw_score}")
