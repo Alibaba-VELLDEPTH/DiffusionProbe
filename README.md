@@ -25,6 +25,7 @@ We introduce a probing framework that leverages **CNN-based probes** to predict 
 
 ## 📰 Latest News
 
+- **[2026.06]** 🚀 We have released the inference weights, training set, and test set on [ModelScope](https://www.modelscope.cn/models/iBooker/DiffusionProbe).
 - **[2026.02]** 🎉 Our paper *Diffusion Probe: Generated Image Result Prediction Using CNN Probes* is accepted as a **poster at CVPR 2026**.  
 - **[2026.02]** 📄 ArXiv version released: https://arxiv.org/abs/2602.23783  
 - More updates will be released soon.
